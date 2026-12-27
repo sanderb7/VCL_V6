@@ -532,9 +532,12 @@ namespace TexDrawLib
         }
 
         public virtual float minWidth => 0;
+        
+        public float maxWidth => -1f;
+        public float maxHeight => -1f;
 
         public virtual float preferredWidth => _lastSavedPreferredSize.x * (m_Overflow >= Overflow.DownScale ? Math.Min(1, rectTransform.rect.height / _lastSavedAtSize.x) : 1);
-
+        
         public virtual float flexibleWidth => -1;
 
         public virtual float minHeight => 0;
