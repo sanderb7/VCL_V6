@@ -66,3 +66,4 @@ $RECYCLE.BIN/
 
 # Project-specific asset exclusions
 # Add additional directories below as needed.
+.DS_Store
