@@ -1,4 +1,11 @@
 Base path: '/Applications/Unity/Hub/Editor/6000.5.3f1/Unity.app/Contents', plugins path '/Applications/Unity/Hub/Editor/6000.5.3f1/PlaybackEngines', jobs: y
+<<<<<<< Updated upstream
+=======
+Cmd: initializeCompiler
+
+Cmd: initializeCompiler
+
+>>>>>>> Stashed changes
 Cmd: initializeCompiler
 
 Cmd: initializeCompiler
