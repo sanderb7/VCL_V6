@@ -1,0 +1,7 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="TEXDrawCore.csproj" />
+  <Project Path="TEXDrawRuntime.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="TEXDrawEditor.csproj" />
+</Solution>
